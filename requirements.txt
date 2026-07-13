@@ -1,0 +1,6 @@
+# All pure-Python or Termux-installable. No compiled build steps required:
+# - Pillow: on Termux install via `pkg install python-pillow` instead of pip
+# - ffmpeg is a system binary: `pkg install ffmpeg` (Termux) / `brew install ffmpeg` (Mac)
+requests>=2.31
+Pillow>=10.0
+edge-tts>=6.1

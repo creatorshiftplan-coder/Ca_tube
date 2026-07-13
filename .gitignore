@@ -1,0 +1,14 @@
+# Secrets
+.env
+*.token.json
+
+# Per-day pipeline output (facts, scripts, audio, slides, videos)
+videos/
+
+# Downloaded fonts (see scripts/fetch_fonts.sh)
+fonts/*.ttf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
